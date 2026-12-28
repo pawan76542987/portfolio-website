@@ -32,9 +32,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://pawanuniyara.dev'),
+  metadataBase: new URL('https://www.pawanuniyara.tech'),
   alternates: {
-    canonical: 'https://pawanuniyara.dev',
+    canonical: 'https://www.pawanuniyara.tech',
   },
   title: 'Pawan Uniyara — Full-Stack Developer & CSE (AI/ML) Undergraduate',
   description:
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://pawanuniyara.dev',
+    url: 'https://www.pawanuniyara.tech',
     title: 'Pawan Uniyara — Full-Stack Developer & CSE (AI/ML) Undergraduate',
     description:
       'Personal engineering portfolio of Pawan Uniyara. Building thoughtful software at the intersection of engineering, interaction, and the web.',
@@ -106,7 +106,7 @@ export default function RootLayout({
     name: personalInfo.fullName,
     alternateName: personalInfo.displayName,
     jobTitle: personalInfo.role,
-    url: 'https://pawanuniyara.dev',
+    url: 'https://www.pawanuniyara.tech',
     email: personalInfo.email,
     sameAs: [
       personalInfo.githubUrl,
