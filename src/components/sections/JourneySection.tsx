@@ -24,8 +24,8 @@ export function JourneySection() {
       <div className="container">
         <SectionHeader
           eyebrow="ACADEMIC BACKGROUND & EXPERIENCE"
-          title="Education, Freelance & Building Journey"
-          subtitle="An honest timeline of academic coursework, practical client web projects, and continuous technical exploration."
+          title="Education & Project Journey"
+          subtitle="Academic coursework, personal web projects, and continuous technical exploration."
         />
 
         <div className={styles.timelineContainer}>

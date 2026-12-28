@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: '*',
       allow: '/',
     },
-    sitemap: 'https://pawanuniyara.dev/sitemap.xml',
+    sitemap: 'https://www.pawanuniyara.tech/sitemap.xml',
   };
 }

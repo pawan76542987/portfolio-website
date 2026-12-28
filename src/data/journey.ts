@@ -3,7 +3,7 @@ import { ExperienceItem } from '@/types';
 export const journeyData: ExperienceItem[] = [
   {
     id: 'undergrad-education',
-    period: '2023 — Present (2nd Year)',
+    period: '2025 — Present (2nd Year)',
     role: 'B.Tech in Computer Science & Engineering (AI & ML)',
     organization: 'Mirai School of Technology',
     type: 'education',
@@ -20,20 +20,20 @@ export const journeyData: ExperienceItem[] = [
   },
   {
     id: 'freelance-web-dev',
-    period: '2023 — Present',
-    role: 'Freelance Web Developer & Frontend Builder',
-    organization: 'Independent / Client Projects',
-    type: 'freelance',
+    period: 'Ongoing Projects',
+    role: 'Independent Web Projects & Frontend Development',
+    organization: 'Personal Projects & Coursework',
+    type: 'building',
     location: 'Remote / Delhi NCR',
     description:
-      'Designing and developing modern, responsive websites and web applications for businesses and individual clients. Focusing on clean UI architecture, conversion clarity, and fast turnaround times.',
+      'Building responsive web interfaces and practicing frontend development through personal projects and coursework. Available for small, clearly scoped web assignments.',
     highlights: [
-      'Delivered responsive web interfaces customized to client branding and business objectives',
-      'Engineered structured pricing sections, lead capture mechanisms, and interactive product showcases',
-      'Ensured cross-browser compatibility and optimized mobile viewport responsiveness',
-      'Managed end-to-end frontend deployment pipelines on Vercel',
+      'Built responsive web interfaces in personal projects and coursework',
+      'Built sample pricing sections, interactive catalogs and contact layouts',
+      'Practiced responsive layouts and mobile viewport testing',
+      'Deployed personal web projects on Vercel',
     ],
-    skillsUsed: ['Next.js', 'React', 'JavaScript', 'CSS Modules', 'UI/UX Design', 'Vercel'],
+    skillsUsed: ['HTML', 'CSS', 'JavaScript', 'React', 'Git', 'Vercel'],
   },
   {
     id: 'creative-engineering-lab',

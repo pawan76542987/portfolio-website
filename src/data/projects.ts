@@ -15,10 +15,10 @@ export const projectsData: Project[] = [
     solution:
       'Engineered a high-impact, responsive fitness platform with structured pricing tables, clear call-to-action hierarchies, reusable UI component architecture, and asset optimization for swift mobile load times.',
     contributions: [
-      'Designed and developed the component-driven frontend architecture with React/Next.js',
+      'Designed and developed the frontend using React, Vite and TypeScript',
       'Built fluid, responsive layouts optimized for mobile, tablet, and desktop viewports',
       'Structured program tiers, pricing models, and lead-generation contact pathways',
-      'Optimized visual media delivery to minimize layout shifts (CLS) and improve load speed',
+      'Built visual media and interactive sections',
       'Configured continuous deployment and edge routing via Vercel',
     ],
     technicalHighlights: [
@@ -27,7 +27,7 @@ export const projectsData: Project[] = [
       'Optimized asset delivery pipeline',
       'Production deployment on Vercel',
     ],
-    technologies: ['React', 'Next.js', 'JavaScript', 'CSS Modules', 'HTML5', 'Vercel'],
+    technologies: ['React', 'Vite', 'TypeScript', 'Tailwind CSS', 'Three.js', 'Vercel'],
     liveUrl: 'https://train-beyond-limits-gym.vercel.app/',
     githubUrl: 'https://github.com/pawan76542987/TRAIN-BEYOND-LIMITS-gym',
     featured: true,
@@ -69,7 +69,7 @@ export const projectsData: Project[] = [
       'CSS micro-interactions with hardware-accelerated transforms',
       'Fast client-side rendering pipeline',
     ],
-    technologies: ['Next.js', 'React', 'JavaScript', 'CSS3', 'HTML5', 'Vercel'],
+    technologies: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Supabase', 'Vercel'],
     liveUrl: 'https://zero-gaming-using-anti-gravity.vercel.app/',
     githubUrl: 'https://github.com/pawan76542987/Zero-gaming-using-AntiGravity',
     featured: true,
@@ -110,9 +110,9 @@ export const projectsData: Project[] = [
       'Fluid transition states and interactive card elevations',
       'Clean modular frontend architecture',
     ],
-    technologies: ['React', 'Next.js', 'JavaScript', 'CSS3', 'HTML5', 'Vercel'],
+    technologies: ['React', 'Vite', 'TypeScript', 'Tailwind CSS', 'Vercel'],
     liveUrl: 'https://stream-flix-nu-eight.vercel.app/',
-    githubUrl: 'https://github.com/pawan76542987',
+    githubUrl: 'https://github.com/pawan76542987/StreamFlix',
     featured: true,
     accentColor: '#f43f5e',
     architectureHighlights: [
